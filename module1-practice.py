@@ -6,12 +6,56 @@
 #parts=name.split()
 #print(f"hello {parts[0]}")
 #print(f"your last name is {parts[-1]}")
-#main()
+#main()    
 
-def maths():
-    x=int(input("what is the value of x?:"))
-    print("X is", output(x))
-def output(x):
-    return x*x
-    
-maths ()
+"""name=input("What is your full name").title()
+parts=name.split()
+rest=" ".join(parts[1:])
+print(f"your first name is {parts[0]}, your other name is {rest}")
+x=int(input("What's x? "))
+y=int(input("What's y? "))
+z=x+y
+print(z)
+x=float(input("What is the value of x?:"))
+y=float(input("What is the value of y?:"))
+z=x+y
+print("The answer is:",round(z,2))
+print(f"{z:.2f}")
+print(f"{1000000:,}")
+print(type("5"),type(5),type(5.0),type(True))
+x=int(input("Input the value of x:"))
+y=int(input("input the value of y:"))
+if x > y:
+    print("X is greater than y")
+elif x<y:
+    print("x is less than y")
+else:
+    print("x is equal to y")
+Attendance=int(input("Input attendance score: "))
+Score=int(input("Input Score: "))
+
+if Score>100:
+    print("Invalid Score. Please input a score <=100")
+if Attendance<75:
+    print ("F")
+elif Score>=70:
+    print("A")
+
+elif Score>=60:
+    print("B")
+elif Score>=50:
+    print("C")
+elif Score>=40:
+    print("D")
+else:
+    print("F")
+
+def even_number(n):
+    if n%2==0:
+     return True
+    else:
+     return False
+print(even_number(7))"""
+def even_number(n):
+    return n%2==0
+print(even_number(9))
