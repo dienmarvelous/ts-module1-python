@@ -55,7 +55,33 @@ def even_number(n):
      return True
     else:
      return False
-print(even_number(7))"""
+print(even_number(7))
 def even_number(n):
     return n%2==0
 print(even_number(9))
+name=input("What is your name")
+match name:
+    case "Ada"| "Obi"| "Tolu" |"Effiong":
+        print("Data Science")
+    case "Effiong":
+        print("Computer Science")
+    case _:
+        print("Who?")"""
+attendance=float(input("Enter Attendance Score"))
+score=float(input("Enter Exam Score"))
+if attendance<=75:
+    print("F: Attendance is below 75%")
+else:
+    match score:
+        case s if s >100:
+            print("Input valid score")
+        case s if s >=80:
+            print("A")
+        case s if s >=60:
+            print("B")
+        case s if s >=50:
+            print("C")
+        case s if s >=40:
+            print("D")
+        case _:
+            print("F")
