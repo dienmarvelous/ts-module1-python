@@ -66,7 +66,7 @@ match name:
     case "Effiong":
         print("Computer Science")
     case _:
-        print("Who?")"""
+        print("Who?")
 attendance=float(input("Enter Attendance Score"))
 score=float(input("Enter Exam Score"))
 if attendance<=75:
@@ -85,3 +85,44 @@ else:
             print("D")
         case _:
             print("F")
+
+i=0
+while i<3:
+    print("meow")
+    i+=1
+
+    def main():
+    number = get_number()
+    meow(number)
+
+
+def get_number():
+    while True:
+        n = int(input("What's n? "))
+        if n > 0:
+            return n
+
+
+def meow(n):
+    for _ in range(n):
+        print("meow")
+
+
+main()
+for student in students:
+    print(student)
+
+for i in range(4):
+    print(i, students[i])
+for x in range(len(students)):
+    print(x, students[x])
+for y in sorted(students, reverse=True):
+    print(students.index(y), y)
+
+students = ["Ada","Greatness","Goodness", "Dien", "Marvelous"]
+for i, position in enumerate(sorted(students, reverse=True), start=1):
+    print(i, position)"""
+
+students = ["Dien", "Marvelous", "Greatness", "Goodness", "Happiness"]
+for student in range(len(students)):
+    print(student, students[student])
