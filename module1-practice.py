@@ -109,6 +109,7 @@ def meow(n):
 
 
 main()
+student= ["Ada","Greatness","Goodness", "Dien", "Marvelous"]
 for student in students:
     print(student)
 
@@ -121,8 +122,25 @@ for y in sorted(students, reverse=True):
 
 students = ["Ada","Greatness","Goodness", "Dien", "Marvelous"]
 for i, position in enumerate(sorted(students, reverse=True), start=1):
-    print(i, position)"""
+    print(i, position)
 
 students = ["Dien", "Marvelous", "Greatness", "Goodness", "Happiness"]
 for student in range(len(students)):
     print(student, students[student])
+students= ["Ada","Greatness","Goodness", "Dien", "Marvelous"]
+for i in sorted(students, reverse=True):
+    print(students.index(i), i)
+
+#Dictionary
+scores= {"Ada":65, "Goodness":75, "Greatness":85, "Marvelous":95, "Dien":105}
+for i, (name, score) in enumerate(sorted(scores.items(), reverse=True), start=1):
+    print(i, name, score)
+students= [
+            {"name":"Ada", "score":65, "city":"Lagos"},
+           {"name":"Goodness", "score":75, "city":"Abuja"},
+            {"name": "Greatness", "score":85, "city":"PortHarcourt"},
+            {"name": "Marvelous", "score":95, "city":"Enugu"},
+             { "name":"Dien", "score":105, "city":"Jalingo"},
+]
+for student in students:
+    print(student["name"], student["score"], student["city"])"""
