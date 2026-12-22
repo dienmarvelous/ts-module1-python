@@ -140,7 +140,10 @@ students= [
            {"name":"Goodness", "score":75, "city":"Abuja"},
             {"name": "Greatness", "score":85, "city":"PortHarcourt"},
             {"name": "Marvelous", "score":95, "city":"Enugu"},
-             { "name":"Dien", "score":105, "city":"Jalingo"},
+             { "name":"Dien", "score":"N/A", "city":"Jalingo"},
 ]
+print(f"{'Name':<15}{'Score':<10}{'City':<18}")
+print("-"*(15+10+18))
+
 for student in students:
-    print(student["name"], student["score"], student["city"])"""
+    print(f"{student['name']:<15}{student['score']:<10}{student['city']:<18}")"""
