@@ -146,4 +146,23 @@ print(f"{'Name':<15}{'Score':<10}{'City':<18}")
 print("-"*(15+10+18))
 
 for student in students:
-    print(f"{student['name']:<15}{student['score']:<10}{student['city']:<18}")"""
+    print(f"{student['name']:<15}{student['score']:<10}{student['city']:<18}")
+
+
+#handling an error: This displays "X is not an integer", instead of failing or displaying ValueError
+try:
+    x= int(input("what is x?:"))
+except ValueError:
+    print("X is not an integer")
+else:
+    print(f"x is {x}")
+#To keep asking untill an integer is inputed: use "while True" to create a loop and "break" to break the loop when the right input is receved
+while True:
+    try:
+        x= int(input("What is x?:"))
+    except ValueError:
+        print("x is not an integer")
+    else:
+        break
+print(f"x is {x}")"""
+
