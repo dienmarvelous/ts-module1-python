@@ -244,4 +244,42 @@ def get_int(int_input):
         except ValueError:
             print("Please enter only integer")
 
+main()
+
+# Another version that allows the text input for address to accept spaces, commas, numbers, full stops, etc.
+
+def main():
+    first_name=get_text("What is your first name?:")
+    sur_name=get_text("What is your surname?:")
+    age=get_int("What is your age?:")
+    address=get_address("What is your address?:")
+
+    print()
+    print(f"Name:     {first_name} {sur_name}")
+    print(f"Age:       {age}")
+    print(f"Address:    {address}")
+
+def get_text(text_only):
+    while True:
+        text=input(text_only).strip()
+        if text.replace(" ", "").isalpha():
+            return text
+        print("Please type only text")
+
+def get_int(int_only):
+    while True:
+        try:
+            return int(input(int_only))
+        except ValueError:
+            print("Please enter only intergers")
+
+def get_address(address):
+    while True:
+        text=input(address).strip()
+        if text:
+            return text
+        print("Please enter a valid address")
 main()"""
+        
+
+
