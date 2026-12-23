@@ -164,7 +164,7 @@ while True:
         print("x is not an integer")
     else:
         break
-print(f"x is {x}")"""
+print(f"x is {x}")
 
 #2: Second version of the above:
 
@@ -188,4 +188,60 @@ def get_int(prompt):
             print("Please input a whole number")
 main()
 
-# To ensure only text is inputed and only integers where necessary
+#1 To ensure only text is inputed and only integers where necessary
+
+def main():
+    first_name=get_text("What is your first name?:")
+    sur_name=get_text("What is your surname?:")
+    age=get_int("What is your age?:")
+    house_number=get_int("What is your house number?:")
+    address=input("What is your address?:")
+
+    print()
+    print(f"Name:      {first_name} {sur_name}")
+    print(f"Age:        {age}")
+    print(f"Address:       {house_number}, {address}")
+
+def get_text(text_input):
+    while True:
+            text=input(text_input)
+            if text.isalpha():
+                return text
+            print("Please input only text")
+def get_int(int_input):
+    while True:
+        try:
+            return int(input(int_input))
+        except ValueError:
+            print("Please input only integers")
+main()
+
+#2 another version, to remove spaces inbetween because they are can be read as not text
+
+def main():
+    first_name=get_text("What is your first name?:")
+    sur_name=get_text("What is your surname?:")
+    age=get_int("What is your age?:")
+    house_number=get_int("What is your house number?:")
+    address=get_text("What is your address?:")
+
+    print()
+    print(f"Name:     {first_name} {sur_name}")
+    print(f"Age:       {age}")
+    print(f"Address:      {house_number}, {address}")
+
+def get_text(text_input):
+    while True:
+        text=input(text_input).strip()
+        if text.replace(" ", "").isalpha():
+            return text
+        print("Please type only text")
+
+def get_int(int_input):
+    while True:
+        try:
+            return int(input(int_input))
+        except ValueError:
+            print("Please enter only integer")
+
+main()"""
