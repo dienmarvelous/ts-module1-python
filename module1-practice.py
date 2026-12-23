@@ -156,7 +156,7 @@ except ValueError:
     print("X is not an integer")
 else:
     print(f"x is {x}")
-#To keep asking untill an integer is inputed: use "while True" to create a loop and "break" to break the loop when the right input is receved
+#1: To keep asking untill an integer is inputed: use "while True" to create a loop and "break" to break the loop when the right input is receved
 while True:
     try:
         x= int(input("What is x?:"))
@@ -166,3 +166,26 @@ while True:
         break
 print(f"x is {x}")"""
 
+#2: Second version of the above:
+
+def main():
+    Name = input(f"What is your name?:")
+    Country=input(f"What is your Country?:")
+    Age=get_int(f"What is your age?:")
+    House_Number=get_int(f"What is Your house Number?:")
+    Address=input(f"Type your address:")
+    print()
+    print(f"Name:        {Name}")
+    print(f"Country:     {Country}")
+    print(f"Age:         {Age}")
+    print(f"Adress:     {House_Number} {Address}")
+
+def get_int(prompt):
+    while True:
+        try:
+           return int(input(prompt))
+        except ValueError:
+            print("Please input a whole number")
+main()
+
+# To ensure only text is inputed and only integers where necessary
