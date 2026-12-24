@@ -301,3 +301,10 @@ print(numb)
 from statistics import mean, median
 scores=[10,29,36,45,34,67,89,34,100]
 print(mean(scores))"""
+
+#sys function
+import sys
+if len(sys.argv)<2:
+    sys.exit("Too few arguments")
+for arg in sys.argv[1:]:
+    print("hello your name is", arg)
