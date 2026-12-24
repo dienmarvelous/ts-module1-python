@@ -279,7 +279,25 @@ def get_address(address):
         if text:
             return text
         print("Please enter a valid address")
-main()"""
-        
+main()
 
+#Using the random module
+#version 1
+import random
+coin = random.choice(["Head", "Tail"])
+print(coin)
 
+#version 2: wrap everything inside print function
+import random
+print(random.choice(["Head", "Tail"]))
+print(random.randint(1,10))
+cards=["Jack","Queen","King"]
+random.shuffle(cards)
+print(cards)
+
+import statistics
+numb=statistics.mean([1, 2, 3, 4, 5, 6, 7, 8, 9, 10])
+print(numb)
+from statistics import mean, median
+scores=[10,29,36,45,34,67,89,34,100]
+print(mean(scores))"""
