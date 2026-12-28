@@ -313,12 +313,25 @@ def welcome(name, city):
 print(f"Welcome, {name} from {city}!")
 
 welcome("Ada", "Lagos")
-welcome("Tobi", "Abuja")"""
+welcome("Tobi", "Abuja")
 
 def main ():
     hello("world")
     
-
+#Dunder variable: __name__ stops main from running if another file imports the file with the code below
 def hello(name):
    print(f"Hello, {name}")
-main()
+if __name__=="__main__":
+    main()
+
+#Writing and Reading a file
+name=input("What is your name?:")
+with open("name.txt", "a") as file:
+    file.write(f"{name}\n")
+
+names=[]
+with open("name.txt") as file:
+    for line in file:
+        names.append(line.rstrip())
+for name in sorted(names):
+    print(f"hello, {name}")"""
