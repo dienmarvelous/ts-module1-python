@@ -314,3 +314,11 @@ print(f"Welcome, {name} from {city}!")
 
 welcome("Ada", "Lagos")
 welcome("Tobi", "Abuja")"""
+
+def main ():
+    hello("world")
+    
+
+def hello(name):
+   print(f"Hello, {name}")
+main()
